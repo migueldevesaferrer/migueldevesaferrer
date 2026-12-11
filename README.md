@@ -1,6 +1,6 @@
 # Miguel Ángel Devesa Ferrer
 
-**Data & AI | Telecommunications Engineer** · Valencia, Spain
+**Data Scientist & AI Engineer** · Spain · Open to relocate
 
 Telecommunications engineer (UPV) with R&D experience in photonics at VLC Photonics and iPronics Programmable Photonics, now specialised in Data Science and AI after completing a Master's in Data Science & AI at Evolve Academy in December 2026. I build end-to-end data solutions: analysis and visualisation, machine learning models, LLM/RAG assistants, and reproducible deployment with Docker, CI/CD and MLflow.
 
